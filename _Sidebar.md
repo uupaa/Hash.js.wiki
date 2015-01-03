@@ -1,6 +1,6 @@
 - Hash
-    - [Hash.MD5](./MD5)
-    - [Hash.SHA1](./SHA1)
-    - [Hash.HMAC](./HMAC)
-    - [Hash.Adler32](./Adler32)
-    - [Hash.XXHash](./XXHash)
+    - [MD5](./MD5)
+    - [SHA1](./SHA1)
+    - [HMAC](./HMAC)
+    - [Adler32](./Adler32)
+    - [XXHash](./XXHash)
