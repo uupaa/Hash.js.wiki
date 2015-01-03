@@ -1,0 +1,26 @@
+## HAMC
+
+[Hash.HMAC](#hashhmac) と Hash.HMACString(hashhmacstring) は HMAC-SHA1 と HMAC-MD5 ハッシュを計算する機能を提供します。
+
+概要は、 http://en.wikipedia.org/wiki/HMAC をご覧ください。
+
+## Hash.HMAC
+
+Hash.HMAC(method:String, key:Uint8Array, message:Uint8Array):Uint8Array は key と message を元に計算した16進文字列(0-9,a-f)を返します。
+method には "SHA1" または "MD5" を指定します。
+
+```js
+var key = Hash.STR_U8A("key");
+var message = Hash.STR_U8A("The quick brown fox jumps over the lazy dog");
+var hash = Hash.HMAC("SHA1", key, message); // [222, 124, 155, 133, 184, 183, 138, 166, 188, 138, 122, 54, 247, 10, 144, 112, 28, 157, 180, 217]
+```
+
+
+## Hash.HMACString
+
+Hash.HMACString(method:String, key:String, message:String):String は key と message の型を String に変更した Hash.HMAC です。
+
+```js
+var hash = Hash.HMACString("MD5", "key", "The quick brown fox jumps over the lazy dog"); // "80070713463e7749b90c2dc24911e275"
+```
+
