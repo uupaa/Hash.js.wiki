@@ -18,9 +18,9 @@ var hash = Hash.HMAC("SHA1", key, message); // [222, 124, 155, 133, 184, 183, 13
 
 ## Hash.HMACString
 
-Hash.HMACString(method:String, key:String, message:String):String は key と message の型を String に変更した Hash.HMAC です。
+Hash.HMACString(method:String, key:String, message:String):String は Hash.HMAC の別バージョンです。  
+key, message, 戻り値の型が異なります。
 
 ```js
 var hash = Hash.HMACString("MD5", "key", "The quick brown fox jumps over the lazy dog"); // "80070713463e7749b90c2dc24911e275"
 ```
-
