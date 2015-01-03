@@ -7,4 +7,3 @@ Hash.js は、Uint8Array や String から計算した Hash 値を返すハッ�
 - [Hash.HMAC](./HMAC)
 - [Hash.Adler32](./Adler32)
 - [Hash.XXHash](./XXHash)
-- [Hash.Huffman](./Huffman)
