@@ -1,3 +1,13 @@
+Hash.MD5 は Uint8Array や String から MD5 Hash を計算します。
+
+## API
+
+```js
+Hash["MD5"]            = MD5;           // Hash.MD5(source:Uint8Array):Uint8Array
+Hash["MD5String"]      = MD5String;     // Hash.MD5String(source:String):HexString
+```
+
+
 ## Hash.MD5
 
 Hash.MD5(source:Uint8Array):Uint8Array は MD5 Hash を計算し返します。
