@@ -1,8 +1,12 @@
-## HAMC
+Hash.HMAC は HMAC-SHA1 と HMAC-MD5 ハッシュを計算する機能を提供します。  
+HMACの概要は http://en.wikipedia.org/wiki/HMAC をご覧ください。
 
-[Hash.HMAC](#hashhmac) と Hash.HMACString(hashhmacstring) は HMAC-SHA1 と HMAC-MD5 ハッシュを計算する機能を提供します。
+## API
 
-概要は、 http://en.wikipedia.org/wiki/HMAC をご覧ください。
+```js
+Hash["HMAC"]           = HMAC;          // Hash.HMAC(method:String, key:Uint8Array, message:Uint8Array):Uint8Array
+Hash["HMACString"]     = HMACString;    // Hash.HMACString(method:String, key:String, message:String):String
+```
 
 ## Hash.HMAC
 
