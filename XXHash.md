@@ -1,3 +1,12 @@
+XXHash は Uint8Array や String から [xxHash](https://code.google.com/p/xxhash/) の値を計算し返します。
+
+## API
+
+```js
+Hash["XXHash"]         = XXHash;        // Hash.XXHash(source:Uint8Array, seed:Integer = 0):UINT32
+Hash["XXHashString"]   = XXHashString;  // Hash.XXHashString(source:String, seed:Integer = 0):HexString
+```
+
 ## Hash.XXHash
 
 Hash.XXHash(source:Uint8Array):UINT32 は xxHash を計算し返します。
