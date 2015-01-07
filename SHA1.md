@@ -1,3 +1,13 @@
+Hash.SHA1 は、Uint8Array や String から SHA1 Hash の値を計算し返します。
+
+## API
+
+```js
+Hash["SHA1"]           = SHA1;          // Hash.SHA1(source:Uint8Array):Uint8Array
+Hash["SHA1String"]     = SHA1String;    // Hash.SHA1String(source:String):HexString
+```
+
+
 ## Hash.SHA1
 
 Hash.SHA1(source:Uint8Array):Uint8Array は SHA1 Hash を計算し返します。
