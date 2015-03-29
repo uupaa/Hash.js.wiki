@@ -4,3 +4,5 @@
     - [HMAC](./HMAC)
     - [Adler32](./Adler32)
     - [XXHash](./XXHash)
+    - [MurMur](./MurMur)
+    - [CRC32](./CRC32)
