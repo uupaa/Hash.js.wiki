@@ -9,10 +9,10 @@ Hash["MD5"] = MD5; // Hash.MD5(source:Uint8Array|String):Uint8Array|HexString
 
 ## Hash.MD5
 
-Hash.MD5(source:Uint8Array|String):Uint8Array|HexString は MD5 Hash を計算し返します。
+Hash.MD5(source:Uint8Array|String, hex:Boolean = false):Uint8Array|HexString は MD5 Hash を計算し返します。
 
 ```js
+Hash.MD5("hello", true); // "5d41402abc4b2a76b9719d911017c592"
 Hash.MD5("hello"); // [93, 65, 64, 42, 188, 75, 42, 118, 185, 113, 157, 145, 16, 23, 197, 146]
 
-Hash.MD5("hello", true); // "5d41402abc4b2a76b9719d911017c592"
 ```
