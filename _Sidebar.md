@@ -1,5 +1,5 @@
 - [Hash](./Home)
-    - [MD5](./Hash#md4)
+    - [MD5](./Hash#md5)
     - [SHA1](./Hash#sha1)
     - [HMAC](./Hash#hmac)
     - [Adler32](./Hash#adler32)
