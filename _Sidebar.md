@@ -1,4 +1,4 @@
-- Hash
+- [Hash](./Home)
     - [MD5](./MD5)
     - [SHA1](./SHA1)
     - [HMAC](./HMAC)
