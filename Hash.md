@@ -1,6 +1,9 @@
 
 ## API
 
+Hash オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.Hash.xxx` と記述してください。
+
 ```
 Hash.MD5(source:Uint8Array|String,
          hex:Boolean = false):Uint8Array|HexString
