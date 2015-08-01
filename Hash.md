@@ -1,7 +1,10 @@
 ## Namespace
 
-Hash オブジェクトは、WebModule 名前空間以下に配置(`GLOBAL.WebModule.Hash`)されています。  
-[GLOBAL 名前空間](https://github.com/uupaa/WebModule/wiki/WebModuleIdiom)に直接配置(`GLOBAL.Hash`)するには、Hash.js を読み込む前に [`WebModule.publish = true;`](https://github.com/uupaa/WebModule/wiki/WebModule.js) を実行してください。
+Hash オブジェクトは、WebModule 名前空間以下に配置(`WebModule.Hash`)されています。  
+
+Hash.js を読み込む前に [`WebModule.publish = true;`](https://github.com/uupaa/WebModule/wiki/WebModule.js) を行うと、
+Hash オブジェクトを [GLOBAL 名前空間以下に直接配置](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global) できます。
+
 
 ## API
 
