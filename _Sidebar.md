@@ -1,6 +1,6 @@
-[Home](./Home)
+[Spec](./Home)
 
-- [API](./Hash)
+- [API Spec](./Hash)
   - [MD5](./Hash#hashmd5)
   - [SHA1](./Hash#hashsha1)
   - [HMAC](./Hash#hashhmac)
