@@ -37,6 +37,12 @@ Hash.CRC32(source:Uint8Array|String,
            offset:UINT32 = 0,
            length:UINT32 = 0,
            crc:UINT32 = 0):UINT32|HexString
+
+Hash.CRC32M(source:Uint8Array|String,
+            hex:Boolean = false,
+            offset:UINT32 = 0,
+            length:UINT32 = 0,
+            crc:UINT32 = 0):UINT32|HexString
 ```
 
 
@@ -115,4 +121,14 @@ Hash.CRC32(source:Uint8Array|String, hex:Boolean = false, offset:UINT32 = 0, len
 ```js
 Hash.CRC32("hello", true); // "883c9b06"
 Hash.CRC32("hello");       //  2285673222
+```
+
+
+## Hash.CRC32M
+
+Hash.CRC32M(source:Uint8Array|String, hex:Boolean = false, offset:UINT32 = 0, length:UINT32 = 0, crc:UINT32 = 0):UINT32|HexString は CRC32/MPEG-2 を計算し返します。
+
+```js
+Hash.CRC32M("hello", true); // "a1de215e"
+Hash.CRC32M("hello");       //  2715689310
 ```
