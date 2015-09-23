@@ -128,6 +128,8 @@ Hash.CRC32("hello");       //  2285673222
 
 Hash.CRC32M(source:Uint8Array|String, hex:Boolean = false, offset:UINT32 = 0, length:UINT32 = 0, crc:UINT32 = 0):UINT32|HexString は CRC32/MPEG-2 を計算し返します。
 
+この関数は試験的に提供されており、現在テスト中です。
+
 ```js
 Hash.CRC32M("hello", true); // "a1de215e"
 Hash.CRC32M("hello");       //  2715689310
