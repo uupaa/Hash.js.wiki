@@ -8,3 +8,5 @@
   - [XXHash](./Hash#hashxxhash)
   - [MurMur](./Hash#hashmurmur)
   - [CRC32](./Hash#hashcrc32)
+  - [CRC32M](./Hash#hashcrc32m)
+
