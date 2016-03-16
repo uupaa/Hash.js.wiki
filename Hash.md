@@ -1,10 +1,10 @@
 ## Namespace
 
-Hash オブジェクトは、WebModule 名前空間以下に配置(`WebModule.Hash`)されています。  
+Entity of Hash module is located in the global.WebModule.Hash.  
+If you want [publish to global namespace](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global).
 
-Hash.js を読み込む前に [`WebModule.publish = true;`](https://github.com/uupaa/WebModule/wiki/WebModule.js) を行うと、
-Hash オブジェクトを [GLOBAL 名前空間以下に直接配置](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global) できます。
-
+> Hash モジュールの実体は、global.WebModule.Hash にあります。  
+> [global 名前空間に直接公開](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global)する事もできます。その場合は global.Hash でもアクセス可能になります。
 
 ## API
 
