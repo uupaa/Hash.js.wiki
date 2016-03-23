@@ -96,7 +96,7 @@ Hash.CRC(source:Uint8Array|String, model:CRCModelNumber, options:Object = {}):UI
 
 CRCModelNumber に計算方法を指定します。以下の値を指定できます。
 
-| CRCModelNumber   | 
+| CRCModelNumber   |                                               |
 |------------------|-----------------------------------------------|
 | Hash.CRC16       | Hash.CRC16_CCITT の alias です                      |
 | Hash.CRC16_CCITT | X.25, V.41, CDMA, Bluetooth, HDLC, PPP, IrDA で使われている CRC-16-CCITT で計算します |
