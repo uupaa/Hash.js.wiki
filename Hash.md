@@ -8,43 +8,13 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 
 ## API
 
-```
-Hash.MD5(source:Uint8Array|String,
-         hex:Boolean = false):Uint8Array|HexString
-
-Hash.SHA1(source:Uint8Array|String,
-          hex:Boolean = false):Uint8Array|HexString
-
-Hash.HMAC(method:String,
-          key:Uint8Array|String,
-          message:Uint8Array|String,
-          hex:Boolean = false):Uint8Array|HexString
-
-Hash.Adler32(source:Uint8Array|String,
-             hex:Boolean = false,
-             seed:Integer = 1):UINT32|HexString
-
-Hash.XXHash(source:Uint8Array|String,
-            hex:Boolean = false,
-            seed:Integer = 0):UINT32|HexString
-
-Hash.Murmur(source:Uint8Array|String,
-            hex:Boolean = false,
-            seed:Integre = 0):Uint8Array|HexString
-
-Hash.CRC32(source:Uint8Array|String,
-           hex:Boolean = false,
-           offset:UINT32 = 0,
-           length:UINT32 = 0,
-           crc:UINT32 = 0):UINT32|HexString
-
-Hash.CRC32M(source:Uint8Array|String,
-            hex:Boolean = false,
-            offset:UINT32 = 0,
-            length:UINT32 = 0,
-            crc:UINT32 = 0):UINT32|HexString
-```
-
+- [Hash.MD5](#hashmd5)
+- [Hash.SHA1](#hashsha1)
+- [Hash.HMAC](#hashhmac)
+- [Hash.Adler32](#hashadler32)
+- [Hash.XXHash](#hashxxhash)
+- [Hash.Murmur](#hashmurmur)
+- [Hash.CRC](#hashcrc)
 
 ## Hash.MD5
 
@@ -114,23 +84,24 @@ Hash.Murmur("abcdefg", true); // "883c9b06"
 Hash.Murmur("abcdefg");       //  2285673222
 ```
 
-## Hash.CRC32
+## Hash.CRC
 
-Hash.CRC32(source:Uint8Array|String, hex:Boolean = false, offset:UINT32 = 0, length:UINT32 = 0, crc:UINT32 = 0):UINT32|HexString は CRC32 を計算し返します。
+Hash.CRC(source:Uint8Array|String, model:CRCModelNumber, options:Object = {}):UINT32|HexString は CRC を計算し返します。
+
+| CRCModelNumber  | 
+|-----------------|-----------------------------------------------|
+| Hash.CRC32      | Zlib, PNG で使われている CRC-32 で計算します      |
+| Hash.CRC32_MPEG | MPEG-2 TS で使われている CRC-32/MPEG2で計算します |
+
+| options                     |                       |
+|-----------------------------|-----------------------|
+| options.hex:Boolean = false | 16進文字列を返します     |
+| options.offset:UINT32 = 0   | source の読み込み開始位置を指定します |
+| options.length:UINT32 = source.length | source を長さを指定します |
 
 ```js
-Hash.CRC32("hello", true); // "883c9b06"
-Hash.CRC32("hello");       //  2285673222
+Hash.CRC("hello", Hash.CRC16, { hex: true }); // -> "cb42"
+Hash.CRC("hello", Hash.CRC32, { hex: true }); // -> "3610a686"
+Hash.CRC("hello", Hash.CRC32);                // -> 907060870
 ```
 
-
-## Hash.CRC32M
-
-Hash.CRC32M(source:Uint8Array|String, hex:Boolean = false, offset:UINT32 = 0, length:UINT32 = 0, crc:UINT32 = 0):UINT32|HexString は CRC32/MPEG-2 を計算し返します。
-
-この関数は試験的に提供されており、現在テスト中です。
-
-```js
-Hash.CRC32M("hello", true); // "a1de215e"
-Hash.CRC32M("hello");       //  2715689310
-```
