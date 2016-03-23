@@ -1,6 +1,15 @@
 ## CRC-32 Table
 
-`{ width: 32, poly: 0x04c11db7, xorIn: 0xffffffff, reflectIn: true, xorOut: 0xffffffff, reflectOut: true }`
+```js
+{
+  width:      32,
+  poly:       0x04c11db7,
+  xorIn:      0xffffffff,
+  reflectIn:  true,
+  xorOut:     0xffffffff,
+  reflectOut: true
+}
+```
 
 ```
 0x00000000, 0x77073096, 0xee0e612c, 0x990951ba,
@@ -71,7 +80,16 @@
 
 ## CRC-32/MPEG2 Table
 
-`{ width: 32, poly: 0x04c11db7, xorIn: 0xffffffff, reflectIn: false, xorOut: 0x00000000, reflectOut: false }`
+```js
+{
+  width:      32,
+  poly:       0x04c11db7,
+  xorIn:      0xffffffff,
+  reflectIn:  false,
+  xorOut:     0x00000000,
+  reflectOut: false
+}
+```
 
 ```
 0x00000000, 0x04c11db7, 0x09823b6e, 0x0d4326d9,
