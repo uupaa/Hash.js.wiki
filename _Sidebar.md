@@ -9,5 +9,6 @@
   - [MurMur](./Hash#hashmurmur)
   - [CRC](./Hash#hashcrc)
 - [CRC Tables](./CRCTable)
+  - [CRC-32](./CRCTable#crc-32-table)
   - [CRC-32/MPEG2](./CRCTable#crc-32mpeg2-table)
 
