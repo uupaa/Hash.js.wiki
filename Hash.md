@@ -88,16 +88,21 @@ Hash.Murmur("abcdefg");       //  2285673222
 
 Hash.CRC(source:Uint8Array|String, model:CRCModelNumber, options:Object = {}):UINT32|HexString は CRC を計算し返します。
 
-| CRCModelNumber  | 
-|-----------------|-----------------------------------------------|
-| Hash.CRC32      | Zlib, PNG で使われている CRC-32 で計算します      |
-| Hash.CRC32_MPEG | MPEG-2 TS で使われている CRC-32/MPEG2で計算します |
-
 | options                     |                       |
 |-----------------------------|-----------------------|
 | options.hex:Boolean = false | 16進文字列を返します     |
 | options.offset:UINT32 = 0   | source の読み込み開始位置を指定します |
 | options.length:UINT32 = source.length | source を長さを指定します |
+
+CRCModelNumber に計算方法を指定します。以下の値を指定できます。
+
+| CRCModelNumber   | 
+|------------------|-----------------------------------------------|
+| Hash.CRC16       | Hash.CRC16_CCITT の alias です                      |
+| Hash.CRC16_CCITT | X.25, V.41, CDMA, Bluetooth, HDLC, PPP, IrDA で使われている CRC-16-CCITT で計算します |
+| Hash.CRC16_IBM   | SDLC, USB で使われている CRC-16-IBM で計算します |
+| Hash.CRC32       | Zlib, PNG で使われている CRC-32 で計算します      |
+| Hash.CRC32_MPEG  | MPEG-2 TS で使われている CRC-32/MPEG2 で計算します |
 
 ```js
 Hash.CRC("hello", Hash.CRC16, { hex: true }); // -> "cb42"
