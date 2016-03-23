@@ -86,7 +86,7 @@ Hash.Murmur("abcdefg");       //  2285673222
 
 ## Hash.CRC
 
-Hash.CRC(**source**:Uint8Array|String, **model**:CRCModelNumber, **options**:Object = {}):UINT32|HexString は CRC を計算し返します。
+Hash.CRC(**source**:Uint8Array|String, **model**:CRCModelNumber, **options**:Object = {}):UINT32|HexString は CRC を計算し、UINT32 の数値か、16進文字列を返します。
 
 | options                     |                       |
 |-----------------------------|-----------------------|
