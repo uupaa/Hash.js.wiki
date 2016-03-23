@@ -98,15 +98,16 @@ CRCModelNumber に計算方法を指定します。以下の値を指定でき�
 
 | CRCModelNumber   |                                               |
 |------------------|-----------------------------------------------|
-| Hash.CRC16       | Hash.CRC16_CCITT の alias です                      |
-| Hash.CRC16_CCITT | X.25, V.41, CDMA, Bluetooth, HDLC, PPP, IrDA で使われている CRC-16-CCITT で計算します |
-| Hash.CRC16_IBM   | SDLC, USB で使われている CRC-16-IBM で計算します |
-| Hash.CRC32       | Zlib, PNG で使われている CRC-32 で計算します      |
-| Hash.CRC32_MPEG  | MPEG-2 TS で使われている CRC-32/MPEG2 で計算します |
+| Hash.CRC16_CCITT | X.25, V.41, CDMA, Bluetooth, HDLC, PPP, IrDA で使われている CRC-16-CCITT を計算します |
+| Hash.CRC16_IBM   | SDLC, USB で使われている CRC-16-IBM を計算します |
+| Hash.CRC32       | Zlib, PNG で使われている CRC-32 を計算します      |
+| Hash.CRC32_MPEG2 | MPEG-2 TS で使われている CRC-32/MPEG2 を計算します |
 
 ```js
-Hash.CRC("hello", Hash.CRC16, { hex: true }); // -> "cb42"
-Hash.CRC("hello", Hash.CRC32, { hex: true }); // -> "3610a686"
-Hash.CRC("hello", Hash.CRC32);                // -> 907060870
+Hash.CRC("hello", Hash.CRC16_CCITT, { hex: true }); // -> "000032ac"
+Hash.CRC("hello", Hash.CRC16_IBM,   { hex: true }); // -> "000034d2"
+Hash.CRC("hello", Hash.CRC32,       { hex: true }); // -> "3610a686"
+Hash.CRC("hello", Hash.CRC32);                      // -> 907060870
+Hash.CRC("hello", Hash.CRC32_MPEG2);                // -> 3872299714
 ```
 
