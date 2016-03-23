@@ -18,7 +18,7 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 
 ## Hash.MD5
 
-Hash.MD5(source:Uint8Array|String, hex:Boolean = false):Uint8Array|HexString は MD5 Hash を計算し返します。
+Hash.MD5(**source**:Uint8Array|String, **hex**:Boolean = false):Uint8Array|HexString は MD5 Hash を計算し返します。
 
 ```js
 var hallo = new Uint8Array([104, 101, 108, 108, 111]);
@@ -30,7 +30,7 @@ Hash.MD5("hello");       // [93, 65, 64, 42, 188, 75, 42, 118, 185, 113, 157, 14
 
 ## Hash.SHA1
 
-Hash.SHA1(source:Uint8Array|String, hex:Boolean = false):Uint8Array|HexString は SHA1 Hash を計算し返します。
+Hash.SHA1(**source**:Uint8Array|String, **hex**:Boolean = false):Uint8Array|HexString は SHA1 Hash を計算し返します。
 
 ```js
 var hallo = new Uint8Array([104, 101, 108, 108, 111]);
@@ -42,7 +42,7 @@ Hash.SHA1("hello");       // [170, 244, 198, 29, 220, 197, 232, 162, 218, 190, 2
 
 ## Hash.HMAC
 
-Hash.HMAC(method:String, key:Uint8Array|String, message:Uint8Array|String, hex:Boolean = false):Uint8Array|HexString は key と message を元に HMAC-SHA1 Hash または HMAC-MD5 Hash 値を計算し返します。
+Hash.HMAC(**method**:String, **key**:Uint8Array|String, **message**:Uint8Array|String, **hex**:Boolean = false):Uint8Array|HexString は key と message を元に HMAC-SHA1 Hash または HMAC-MD5 Hash 値を計算し返します。
 
 method には "SHA1" または "MD5" を指定可能です。  
 HMACの概要は http://en.wikipedia.org/wiki/HMAC を参照してください。
@@ -59,7 +59,7 @@ Hash.HMAC("SHA1", "key", message);       // [222, 124, 155, 133, 184, 183, 138, 
 
 ## Hash.Adler32
 
-Hash.Adler32(source:Uint8Array|String, hex:Boolean = false, seed:Integer = 1):UINT32|HexString は Adler32 を計算し返します。
+Hash.Adler32(**source**:Uint8Array|String, **hex**:Boolean = false, **seed**:Integer = 1):UINT32|HexString は Adler32 を計算し返します。
 
 ```js
 Hash.Adler32("0123456789abcdef", true); // "1f6b0463"
@@ -68,7 +68,7 @@ Hash.Adler32("0123456789abcdef");       //  527107171
 
 ## Hash.XXHash
 
-Hash.XXHash(source:Uint8Array|String, hex:Boolean = false, seed:Integer = 0):UINT32|HexString は [xxHash](https://code.google.com/p/xxhash/) を計算し返します。
+Hash.XXHash(**source**:Uint8Array|String, **hex**:Boolean = false, **seed**:Integer = 0):UINT32|HexString は [xxHash](https://code.google.com/p/xxhash/) を計算し返します。
 
 ```js
 Hash.XXHash("0123456789abcdef", true); // "c2c45b69"
@@ -77,7 +77,7 @@ Hash.XXHash("0123456789abcdef");       // 3267648361
 
 ## Hash.Murmur
 
-Hash.Murmur(source:Uint8Array|String, hex:Boolean = false, seed:Integre = 0):Uint8Array|HexString は Murmur Hash を計算し返します。
+Hash.Murmur(**source**:Uint8Array|String, **hex**:Boolean = false, **seed**:Integre = 0):Uint8Array|HexString は Murmur Hash を計算し返します。
 
 ```js
 Hash.Murmur("abcdefg", true); // "883c9b06"
@@ -86,7 +86,7 @@ Hash.Murmur("abcdefg");       //  2285673222
 
 ## Hash.CRC
 
-Hash.CRC(source:Uint8Array|String, model:CRCModelNumber, options:Object = {}):UINT32|HexString は CRC を計算し返します。
+Hash.CRC(**source**:Uint8Array|String, **model**:CRCModelNumber, **options**:Object = {}):UINT32|HexString は CRC を計算し返します。
 
 | options                     |                       |
 |-----------------------------|-----------------------|
@@ -110,4 +110,5 @@ Hash.CRC("hello", Hash.CRC32,       { hex: true }); // -> "3610a686"
 Hash.CRC("hello", Hash.CRC32);                      // -> 907060870
 Hash.CRC("hello", Hash.CRC32_MPEG2);                // -> 3872299714
 ```
+
 
