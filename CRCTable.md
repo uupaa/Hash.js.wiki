@@ -1,7 +1,24 @@
+このエントリでは、CRC テーブルを生成するためのパラメタと、その働きについて簡単に説明します。
+
+```js
+Hash.CRC16_CCITT = {       // CRC のモデル名です。
+    width:      16,        // この値は bit数で 16 または 32 です
+    poly:       0x1021,    // polynomial です。テーブルを生成するためのSEEDになります
+                           // reflectIn が true なら左右のビットを反転した値を使用します
+    xorIn:      0x1d0f,    // この値が0以外なら、CRCを計算する前にこの値で xor を取ります
+    reflectIn:  false,     // poly の値を反転する場合は true を指定します
+    xorOut:     0x0000,    // この値が0以外なら、CRCを計算した後にこの値で xor を取ります
+    reflectOut: false,     // この値は現在使用していません。
+}
+```
+
+https://pycrc.org/help.html も参考にしてください。
+
+
 ## CRC-16-CCITT Table
 
 ```js
-{
+Hash.CRC16_CCITT = {
     width:      16,
     poly:       0x1021,
     xorIn:      0x1d0f,
@@ -49,7 +66,7 @@
 ## CRC-16-IBM table
 
 ```js
-{
+Hash.CRC16_IBM = {
     width:      16,
     poly:       0x8005,
     xorIn:      0x0000,
@@ -97,7 +114,7 @@
 ## CRC-32 Table
 
 ```js
-{
+Hash.CRC32 = {
     width:      32,
     poly:       0x04c11db7,
     xorIn:      0xffffffff,
@@ -177,7 +194,7 @@
 ## CRC-32/MPEG2 Table
 
 ```js
-{
+Hash.CRC32_MPEG2 = {
     width:      32,
     poly:       0x04c11db7,
     xorIn:      0xffffffff,
