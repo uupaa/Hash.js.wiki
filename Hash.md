@@ -77,7 +77,9 @@ Hash.XXHash("0123456789abcdef");       // 3267648361
 
 ## Hash.Murmur
 
-Hash.Murmur(**source**:Uint8Array|String, **hex**:Boolean = false, **seed**:Integre = 0):Uint8Array|HexString は Murmur Hash を計算し返します。
+Hash.Murmur(**source**:Uint8Array|String, **hex**:Boolean = false, **seed**:Integre = 0):Uint8Array|HexString は Murmur3  Hash を計算し返します。
+
+
 
 ```js
 Hash.Murmur("abcdefg", true); // "883c9b06"
